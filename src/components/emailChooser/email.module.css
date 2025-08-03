@@ -1,0 +1,51 @@
+.__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    position: relative;
+    padding: 0.75rem 1rem;
+    border-radius: 1.25rem;
+    cursor: pointer;
+
+    &:hover {
+        background-color: rgb(30 31 32 / 1);
+    }
+
+    &::after {
+        border-bottom: 1px solid rgb(68 71 70 / 1);
+        content: "";
+        height: 0;
+        left: 16px;
+        bottom: 0;
+        position: absolute;
+        width: calc(100% - 2rem);
+    }
+
+    .__dp_pic{
+        margin-top: 0.5rem;
+    }
+
+    .__acc_info {
+        display: flex;
+        flex-grow: 1;
+        flex-direction: column;
+
+        .__acc_name {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: rgb(227 227 227 / 1);
+            letter-spacing: 0rem;
+            line-height: 1.5;
+        }
+
+        .__acc_email {
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: rgb(196 199 197 / 1);
+            letter-spacing: 0rem;
+            line-height: 1.4285714286;
+        }
+    }
+}
